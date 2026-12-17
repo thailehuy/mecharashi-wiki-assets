@@ -111,7 +111,7 @@
  },
  {
   "wap": "1036",
-  "client": "cn",
+  "client": "global",
   "poolKey": "Mirage",
   "prefab": "WapGachaMiragePoolItemPrefab",
   "systems": 17,
@@ -199,7 +199,7 @@
  },
  {
   "wap": "1303",
-  "client": "cn",
+  "client": "global",
   "poolKey": "Jyakomaru",
   "prefab": "WapGachaJyakomaruPoolItemPrefab",
   "systems": 12,
@@ -320,7 +320,7 @@
  },
  {
   "wap": "2043",
-  "client": "cn",
+  "client": "global",
   "poolKey": "BaWang",
   "prefab": "WapGachaBaWangPoolItemPrefab",
   "systems": 17,
@@ -408,7 +408,7 @@
  },
  {
   "wap": "2056",
-  "client": "cn",
+  "client": "global",
   "poolKey": "Monarch",
   "prefab": "WapGachaMonarchPoolItemPrefab",
   "systems": 24,
@@ -716,7 +716,7 @@
  },
  {
   "wap": "3302",
-  "client": "cn",
+  "client": "global",
   "poolKey": "Ryuoumaru",
   "prefab": "WapGachaRyuoumaruPoolItemPrefab",
   "systems": 16,

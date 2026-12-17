@@ -507,7 +507,7 @@
  },
  {
   "id": "10103164",
-  "client": "cn",
+  "client": "global",
   "poolKey": "MartiniMoretti",
   "prefab": "PilotGachaMartiniMorettiItemPrefab",
   "systems": 8,
@@ -518,7 +518,7 @@
  },
  {
   "id": "10103165",
-  "client": "cn",
+  "client": "global",
   "poolKey": "AudreyBluecher",
   "prefab": "PilotGachaAudreyBluecherItemPrefab",
   "systems": 14,
@@ -562,7 +562,7 @@
  },
  {
   "id": "10103171",
-  "client": "cn",
+  "client": "global",
   "poolKey": "IkusabeWataru",
   "prefab": "PilotGachaIkusabeWataruItemPrefab",
   "systems": 5,
@@ -573,7 +573,7 @@
  },
  {
   "id": "10103172",
-  "client": "cn",
+  "client": "global",
   "poolKey": "Toraoh",
   "prefab": "PilotGachaToraohItemPrefab",
   "systems": 16,
@@ -617,7 +617,7 @@
  },
  {
   "id": "10103179",
-  "client": "cn",
+  "client": "global",
   "poolKey": "LexuanZheng",
   "prefab": "PilotGachaLexuanZhengItemPrefab",
   "systems": 13,
